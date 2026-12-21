@@ -1,0 +1,11 @@
+build/
+.Xil/
+*.vvp
+*.jou
+*.log
+*.bit
+__pycache__/
+sim/vectors/
+sim/vga_frame.hex
+snap_*.png
+usage_statistics_webtalk.*
